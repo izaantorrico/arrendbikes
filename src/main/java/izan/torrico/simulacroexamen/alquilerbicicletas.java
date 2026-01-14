@@ -1,7 +1,6 @@
 /*
  * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
  */
-
 package izan.torrico.simulacroexamen;
 
 /**
@@ -11,8 +10,5 @@ package izan.torrico.simulacroexamen;
 public class alquilerbicicletas {
 
     public static void main(String[] args) {
-        private Arraylist
-        private 
-       
     }
 }
